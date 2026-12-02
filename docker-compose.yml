@@ -1,0 +1,12 @@
+# Alternatív közvetítő: Eclipse Mosquitto 2.x (a projekt saját brokere helyett).
+# Indítás:  docker compose up -d   majd:  python run_demo.py --external-broker
+# Megjegyzés: hálózati hibainjektálás ($broker/impairment) csak a projekt saját brokerével érhető el.
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2
+    container_name: hvac-mosquitto
+    ports:
+      - "1883:1883"
+    volumes:
+      - ./mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+    restart: unless-stopped

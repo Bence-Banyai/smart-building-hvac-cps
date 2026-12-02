@@ -1,0 +1,8 @@
+# Futásidejű függőségek (a broker és az MQTT-kliens saját, szabványos implementáció - nem kell paho-mqtt)
+numpy>=1.24
+# Kísérletek kiértékelése és ábrák
+scipy>=1.10
+pandas>=2.0
+matplotlib>=3.7
+# Verifikációs tesztek
+pytest>=7.0

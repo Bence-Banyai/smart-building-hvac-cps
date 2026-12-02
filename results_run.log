@@ -1,0 +1,20 @@
+T1 normal day
+  -> T1_normal.csv (60 rows)
+  T1_normal.csv: 34 s
+T2 Pareto sweep
+  -> T2_pareto.csv (210 rows)
+  T2_pareto.csv: 167 s
+T3 disturbances
+  -> T3_disturbance.csv (60 rows)
+  T3_disturbance.csv: 30 s
+T4a early arrival / T4b CO2 offset
+  -> T4a_early.csv (60 rows)
+  T4a_early.csv: 31 s
+  -> T4b_co2offset.csv (60 rows)
+  T4b_co2offset.csv: 32 s
+T5a broker outage (lockstep, 30 sim-min from 10:00)
+  -> T5a_outage.csv (60 rows)
+  T5a_outage.csv: 82 s
+T5b network impairment, real-time 100 ms period (600x), 07:00-17:00
+  -> T5b_network.csv (45 rows)
+  T5b_network.csv: 2700 s

@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+results/live_log.sqlite
+.pytest_cache/
